@@ -1,0 +1,8 @@
+node_modules/
+dist/
+server/rebox.db
+server/rebox.db-shm
+server/rebox.db-wal
+RBPOC/
+.DS_Store
+*.log
